@@ -11,11 +11,11 @@ With us still having class time we will attempt to meet two times a week and sta
 *BRAINSTORM PAGE*
 
 **Team Roles:**
-Hammy = 
-Justin = ?
-Noah = 
+<br> Hammy = 
+<br> Justin = ?
+<br> Noah = 
 
 Personnel Schedules:
-Hammy:
-Justin:
-Noah: 
+<br> Hammy:
+<br> Justin:
+<br> Noah: 
