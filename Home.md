@@ -11,9 +11,9 @@ With us still having class time we will attempt to meet two times a week and sta
 [Brainstorm/Ideas](https://github.com/JustinK72/Functional-Product/wiki/Brainstorm-Ideas)
 
 **Team Roles:**
-<br> Hammy = 
-<br> Justin = ?
-<br> Noah = 
+<br> Hammy = Designer
+<br> Justin = Tech Lead 
+<br> Noah = Back end Developer
 
 Personnel Schedules:
 <br> Hammy Webb: Wednesday 7:30pm - 1:30am, Weekends vary.
