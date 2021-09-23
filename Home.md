@@ -8,7 +8,7 @@ We will have multiple ways of communication outside of class time:
 
 With us still having class time we will attempt to meet two times a week and stay connected via one of the three ways throughout the project.
 
-*BRAINSTORM PAGE*
+[Brainstorm/Ideas](https://github.com/JustinK72/Functional-Product/wiki/Brainstorm-Ideas)
 
 **Team Roles:**
 <br> Hammy = 
