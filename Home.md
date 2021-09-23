@@ -16,6 +16,6 @@ With us still having class time we will attempt to meet two times a week and sta
 <br> Noah = 
 
 Personnel Schedules:
-<br> Hammy:
-<br> Justin:
-<br> Noah: 
+<br> Hammy Webb: Wednesday 7:30pm - 1:30am, Weekends vary.
+<br> Justin Knight: Wednesday, Friday, and Weekends
+<br> Noah Moats: Wednesday , Friday and most Weekends
