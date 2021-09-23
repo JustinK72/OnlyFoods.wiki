@@ -1,6 +1,6 @@
 <h1> Justin Knight </h1>
 <br>
-[GitHub Profile](https://github.com/JustinK72/)
+**Github:** [JustinK72](https://github.com/JustinK72/)
 
 **Enneagram Type:** `Type 2` The Caring, Interpersonal Type: Demonstrative, Generous, People-Pleasing, and Possessive
 <br>
