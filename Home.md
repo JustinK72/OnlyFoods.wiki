@@ -5,3 +5,5 @@
 1. groupme
 1. canvas/una email
 1. in class *last resort*
+
+<br> With us still having class time we will attempt to meet two times a week and stay connected via one of the three ways throughout the project.
