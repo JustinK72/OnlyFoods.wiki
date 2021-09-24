@@ -12,7 +12,7 @@ With us still having class time we will attempt to meet two times a week and sta
 
 **Team Roles:**
 <br> Hammy = Designer
-<br> Justin = Tech Lead 
+<br> Justin = Front end Developer
 <br> Noah = Back end Developer
 
 Personnel Schedules:
