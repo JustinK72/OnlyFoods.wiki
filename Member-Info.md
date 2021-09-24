@@ -1,11 +1,11 @@
-<h1> Justin Knight </h1>
+<h1> Hammy Zack </h1>
 <br>
 
-**Github:** [JustinK72](https://github.com/JustinK72/)
+**Github:** [Hammyzack](https://github.com/Hammyzack)
 
-**Enneagram Type:**
+**Enneagram Type:** `Type 7` The Busy, Fun-Loving Type: Spontaneous, Versatile, Distractible, and Scattered
 <br><br>
-**Skills:**
+**Skills:** Organized, Graphic Design, Social Media, Creative
 <br><br>
 **Interests**
 
@@ -20,10 +20,10 @@
 <br><br>
 **Interests** Playing Games, Playing & listening to Music, Watching Movies, and anything to do with comics/anime
 
-<h1> Justin Knight </h1>
+<h1> Noah Moats </h1>
 <br>
 
-**Github:** 
+**Github:** [NoahMoats](https://gist.github.com/noahmoats)
 
 **Enneagram Type:** `Type 9` The Easygoing, Self-Effacing Type: Receptive, Reassuring, Agreeable, and Complacent
 <br><br>
