@@ -3,8 +3,30 @@
 
 **Github:** [JustinK72](https://github.com/JustinK72/)
 
+**Enneagram Type:**
+<br><br>
+**Skills:**
+<br><br>
+**Interests**
+
+<h1> Justin Knight </h1>
+<br>
+
+**Github:** [JustinK72](https://github.com/JustinK72/)
+
 **Enneagram Type:** `Type 2` The Caring, Interpersonal Type: Demonstrative, Generous, People-Pleasing, and Possessive
 <br><br>
-**Skills:**  `Type 2` The Caring, Interpersonal Type: Demonstrative, Generous, People-Pleasing, and Possessive
+**Skills:** Networking, Flexible, Computer Security, and Determined
 <br><br>
 **Interests** Playing Games, Playing & listening to Music, Watching Movies, and anything to do with comics/anime
+
+<h1> Justin Knight </h1>
+<br>
+
+**Github:** 
+
+**Enneagram Type:** `Type 9` The Easygoing, Self-Effacing Type: Receptive, Reassuring, Agreeable, and Complacent
+<br><br>
+**Skills:** Adaptive, Good Listener, Goes with the flow
+<br><br>
+**Interests** Watching sports, Playing golf, Exploring music
