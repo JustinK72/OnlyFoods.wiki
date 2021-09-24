@@ -7,7 +7,7 @@
 <br><br>
 **Skills:** Organized, Graphic Design, Social Media, Creative
 <br><br>
-**Interests**
+**Interests** Hiking, Gaming, Canoeing, Traveling
 
 <h1> Justin Knight </h1>
 <br>
