@@ -11,7 +11,7 @@ With us still having class time we will attempt to meet two times a week and sta
 [Brainstorm/Ideas](https://github.com/JustinK72/Functional-Product/wiki/Brainstorm-Ideas)
 
 **Team Roles:**
-<br> Hammy = Designer
+<br> Hammy = Tester & Designer
 <br> Justin = Front end Developer
 <br> Noah = Back end Developer
 
