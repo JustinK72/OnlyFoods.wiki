@@ -1,5 +1,6 @@
 <h1> Initial Product Proposal </h1>
 
 - card design
-- foods put first then the restraunts
+- puts food first then the restaurants location and price of order after
 - when you swipe right your given the chance to go there or order out
+- Fast food and restaurants
