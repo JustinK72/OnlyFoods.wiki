@@ -2,7 +2,7 @@
 
 **As a** hungry food lover<br>
 **I Want** some good looking and tasting food<br>
-**So That** my stomach and my brain will be satisfied<br>
+**So That** my stomach and my brain will be satisfied when I am done<br>
 
 - card design
 - puts food first then the restaurants location and price of order after
