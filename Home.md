@@ -1,4 +1,4 @@
-<h1> Welcome to OnlyFoods LLC by Fire Breathing Rubber Duckies wiki! </h1>
+<h1> Welcome to OnlyFoods LLC by Fifty Shades of Food wiki! </h1>
 
 We will have multiple ways of communication outside of class time:
 1. Texting
