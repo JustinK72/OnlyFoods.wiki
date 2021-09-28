@@ -2,5 +2,5 @@
 
 - card design
 - puts food first then the restaurants location and price of order after
-- when you swipe right your given the chance to go there or order out
+- when you swipe right you are given the chance to go there or order out
 - Fast food and restaurants
