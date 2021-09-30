@@ -12,6 +12,8 @@
 
 <h2> Product Proposal </h2>
 - Before and After. What itch are you gonna scratch? <br>
+  1. This is for the indecisive person who does or rather can not decided on a place to eat.
+  1. *Future Idea* Can help groups of people decide
 - Background: other apps, inspiration, interfaces? <br>
 - Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction. <br>
 - Process: Steps. Old way, new way? <br>
