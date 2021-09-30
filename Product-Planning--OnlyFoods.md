@@ -1,4 +1,4 @@
-<h1> Initial Product Proposal </h1>
+<h1> Product Proposal </h1>
 
 **As a** hungry lover of food 🍔 <br>
 **I Want** something good to eat 🥘 <br>
@@ -10,7 +10,7 @@
 - Features menu items from food vendors on or around una's campus
 - can "down swipe" and fully remove the food and/or restraunt
 
-<h2> Product Proposal </h2>
+<h2> Questions </h2>
 <ul>
 <li> Before and After. What itch are you gonna scratch?
   <ul> 
