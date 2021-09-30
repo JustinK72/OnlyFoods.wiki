@@ -11,9 +11,9 @@
 - can "down swipe" and fully remove the food and/or restraunt
 
 <h2> Product Proposal </h2>
-- Before and After. What itch are you gonna scratch? 
-- Background: other apps, inspiration, interfaces?
-- Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction.
-- Process: Steps. Old way, new way? 
-- Approach: How to eat an elephant? (Brainstorm, ideas?) 
-- Presentation/Format: Clear and integrated with the REPO. 
+- Before and After. What itch are you gonna scratch? <br>
+- Background: other apps, inspiration, interfaces? <br>
+- Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction. <br>
+- Process: Steps. Old way, new way? <br>
+- Approach: How to eat an elephant? (Brainstorm, ideas?) <br>
+- Presentation/Format: Clear and integrated with the REPO. <br>
