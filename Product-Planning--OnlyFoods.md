@@ -11,11 +11,18 @@
 - can "down swipe" and fully remove the food and/or restraunt
 
 <h2> Product Proposal </h2>
-- Before and After. What itch are you gonna scratch? <br>
-  1. This is for the indecisive person who does or rather can not decided on a place to eat.
-  1. *Future Idea* Can help groups of people decide
-- Background: other apps, inspiration, interfaces? <br>
-- Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction. <br>
-- Process: Steps. Old way, new way? <br>
-- Approach: How to eat an elephant? (Brainstorm, ideas?) <br>
-- Presentation/Format: Clear and integrated with the REPO. <br>
+<ul>
+<li> Before and After. What itch are you gonna scratch?
+  <ul> 
+  <li> This is for the indecisive person who does or rather can not decided on a place to eat.
+  <li> *Future Idea* Can help groups of people decide
+  </ul>
+<li> Background: other apps, inspiration, interfaces?
+  <ul>
+  <li> Friendly UI
+  <li> Intuitive design
+  </ul>
+<li> Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction.
+<li> Process: Steps. Old way, new way? 
+<li> Approach: How to eat an elephant? (Brainstorm, ideas?)
+<li> Presentation/Format: Clear and integrated with the REPO. 
