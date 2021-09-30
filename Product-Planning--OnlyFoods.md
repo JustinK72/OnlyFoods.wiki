@@ -10,6 +10,7 @@
 - Features items from fast food and restaurants menus
 - can "down swipe" and fully remove the food and/or restraunt
 
+<style>h2{color:Blue;}</style>
 <h2> Product Proposal </h2>
 - Before and After. What itch are you gonna scratch? <br>
 - Background: other apps, inspiration, interfaces? <br>
