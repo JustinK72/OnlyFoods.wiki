@@ -30,7 +30,7 @@
   </ul>
 <li> Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction.
   <ul>
-    <li>
+    <li> [Flowchart:](file:///C:/Users/jknight4/Downloads/pic.html)
   </ul>
 <li> Process: Steps. Old way, new way? 
   <ul>
