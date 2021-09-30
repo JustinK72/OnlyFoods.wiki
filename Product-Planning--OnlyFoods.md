@@ -7,7 +7,7 @@
 - card design
 - puts food first then the restaurants location and price of order after
 - when you swipe right you are given the chance to go there or order out
-- Features items from fast food and restaurants menus
+- Features menu items from food vendors on or around una's campus
 - can "down swipe" and fully remove the food and/or restraunt
 
 <h2> Product Proposal </h2>
