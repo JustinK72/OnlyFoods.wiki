@@ -1,7 +1,7 @@
 <h1> Initial Product Proposal </h1>
 
-**As a** hungry food lover 🍔 <br>
-**I Want** some good looking and tasting food 🥘 <br>
+**As a** hungry lover of food 🍔 <br>
+**I Want** something good to eat 🥘 <br>
 **So That** my stomach and my brain will be satisfied when I am done 😄 <br>
 
 - card design
