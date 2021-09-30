@@ -24,5 +24,9 @@
   </ul>
 <li> Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction.
 <li> Process: Steps. Old way, new way? 
+<ul>
+  <li> Old way: You choose the restaurant first and then you choose your food.
+  <li> New way: You choose your food then you choose your restaurant.
+</ul>
 <li> Approach: How to eat an elephant? (Brainstorm, ideas?)
 <li> Presentation/Format: Clear and integrated with the REPO. 
