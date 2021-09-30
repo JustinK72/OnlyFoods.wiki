@@ -29,6 +29,9 @@
        </ul>
   </ul>
 <li> Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction.
+  <ul>
+    <li>
+  </ul>
 <li> Process: Steps. Old way, new way? 
   <ul>
     <li> Old way: You choose the restaurant first and then you choose your food.
