@@ -21,6 +21,12 @@
   <ul>
   <li> Friendly UI
   <li> Intuitive design
+  <li> Inspired by apps like;
+       <ul>
+           <li> Tinder
+           <li> GrubHub
+           <li> DoorDash
+       </ul>
   </ul>
 <li> Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction.
 <li> Process: Steps. Old way, new way? 
