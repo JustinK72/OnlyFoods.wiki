@@ -12,7 +12,7 @@
 
 <h2> Product Proposal </h2>
 <ul>
-<li> Before and After. What itch are you gonna scratch?
+<li> **Before and After**. What itch are you gonna scratch?
   <ul> 
   <li> This is for the indecisive person who does or rather can not decided on a place to eat.
   <li> *Future Idea* Can help groups of people decide
