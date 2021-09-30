@@ -21,7 +21,7 @@
   <ul>
   <li> Friendly UI
   <li> Intuitive design
-  <li> Inspired by apps like;
+  <li> Inspired by;
        <ul>
            <li> Tinder
            <li> GrubHub
