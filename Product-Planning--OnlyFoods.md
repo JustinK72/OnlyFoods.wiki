@@ -29,9 +29,7 @@
        </ul>
   </ul>
 <li> Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction.
-  <ul>
-     [flowchart](https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg)
-  </ul>
+     <p> [flowchart](https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg) </p>
 <li> Process: Steps. Old way, new way? 
   <ul>
     <li> Old way: You choose the restaurant first and then you choose your food.
@@ -42,9 +40,11 @@
     <li> Create a test website or heroku
     <li> Use a small test database based on UNA food places
     <li> List a fake or test menu for those that you "like"
-    <li> 
+    <li> Able to correctly give the right information for the test
+    <li> Keep the unsure ones in the loop
   </ul>
 <li> Presentation/Format: Clear and integrated with the REPO. 
   <ul>
-    <li>
+    <li> Will first input the product as a site
+    <li> Later on the product we will try for an application
   </ul>
