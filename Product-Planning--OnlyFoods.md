@@ -30,7 +30,7 @@
   </ul>
 <li> Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction.
   <ul>
-    <li> ![flowchart](https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg)
+     [flowchart](https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg)
   </ul>
 <li> Process: Steps. Old way, new way? 
   <ul>
@@ -39,7 +39,10 @@
   </ul>
 <li> Approach: How to eat an elephant? (Brainstorm, ideas?)
   <ul>
-    <li>
+    <li> Create a test website or heroku
+    <li> Use a small test database based on UNA food places
+    <li> List a fake or test menu for those that you "like"
+    <li> 
   </ul>
 <li> Presentation/Format: Clear and integrated with the REPO. 
   <ul>
