@@ -14,22 +14,25 @@
 <ul>
 <li> Before and After. What itch are you gonna scratch?
   <ul> 
-  <li> This is for the indecisive person who does or rather can not decided on a place to eat.
-  <li> *Future Idea* Can help groups of people decide
+    <li> This is for the indecisive person who does or rather can not decided on a place to eat.
+    <li> *Future Idea* Can help groups of people decide
   </ul>
 <li> Background: other apps, inspiration, interfaces?
   <ul>
   <li> Friendly UI
   <li> Intuitive design
   <li> Inspired by;
-       <ul>
-           <li> Tinder
-           <li> GrubHub
-           <li> DoorDash
-       </ul>
+    <ul>
+      <li> Tinder
+      <li> GrubHub
+      <li> DoorDash
+    </ul>
   </ul>
 <li> Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction.
-     <p> [flowchart](https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg) </p>
+  <ul>
+    <li> ~~https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg~~ 
+    <li> Under code in pics folder you will see our flowchart
+  </ul>
 <li> Process: Steps. Old way, new way? 
   <ul>
     <li> Old way: You choose the restaurant first and then you choose your food.
