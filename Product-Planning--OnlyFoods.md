@@ -30,7 +30,7 @@
   </ul>
 <li> Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction.
   <ul>
-    <li> ![flowchart](https://github.com/JustinK72/OnlyFoods/blob/main/pics/flow.jpg)
+    <li> ![flowchart](https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg)
   </ul>
 <li> Process: Steps. Old way, new way? 
   <ul>
