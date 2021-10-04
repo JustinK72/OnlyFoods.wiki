@@ -30,7 +30,7 @@
   </ul>
 <li> Schematic: Flowchart, Process, Interface, Wireframe. Some visual depiction.
   <ul>
-    <li> ~~https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg~~ 
+    <li> Flowchart link down at bottom OR 
     <li> Under code in pics folder you will see our flowchart
   </ul>
 <li> Process: Steps. Old way, new way? 
@@ -52,4 +52,4 @@
     <li> Later on the product we will try for an application
   </ul>
 
-[Flow](https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg)
+[Flowchart](https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg)
