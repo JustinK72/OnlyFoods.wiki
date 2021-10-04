@@ -52,4 +52,4 @@
     <li> Later on the product we will try for an application
   </ul>
 
-[Flowchart](https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg)
+![Flowchart](https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg)
