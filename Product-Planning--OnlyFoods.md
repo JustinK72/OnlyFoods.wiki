@@ -51,3 +51,5 @@
     <li> Will first input the product as a site
     <li> Later on the product we will try for an application
   </ul>
+
+[Flow](https://raw.githubusercontent.com/JustinK72/OnlyFoods/main/pics/flow.jpg)
