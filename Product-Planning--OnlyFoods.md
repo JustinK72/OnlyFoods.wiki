@@ -1,8 +1,8 @@
 <h1> Product Proposal </h1>
 
-**As a** una student 🦁  <br>
-**I Want** to eat something near me on campus 🍔  <br>
-**So That** I can avoid resturant crowds, and find my food quicker 😄  <br>
+**As a** hungry una student 🦁  <br>
+**I Want** chose a menu item from one of the places on campus 🍔  <br>
+**So That** I can avoid restaurant crowds/lines, and find/get my food quicker 😄  <br>
 
 - card design
 - puts food first then the restaurants location and price of order after
