@@ -2,7 +2,7 @@
 
 **As a** hungry una student 🦁  <br>
 **I Want** to chose a menu item from one of the food options on campus 🍔  <br>
-**So That** I can avoid restaurant crowds/lines, and find/get my food quicker 😄  <br>
+**So That** I can order what seems good to me based on pictures rather than not knowing what I want 😄  <br>
 
 - card design
 - puts food first then the restaurants location and price of order after
