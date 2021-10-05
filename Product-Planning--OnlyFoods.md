@@ -1,7 +1,7 @@
 <h1> Product Proposal </h1>
 
 **As a** hungry una student 🦁  <br>
-**I Want** chose a menu item from one of the places on campus 🍔  <br>
+**I Want** to chose a menu item from one of the places on campus 🍔  <br>
 **So That** I can avoid restaurant crowds/lines, and find/get my food quicker 😄  <br>
 
 - card design
