@@ -1,14 +1,14 @@
 <h1> Product Proposal </h1>
 
-**As a** hungry lover of food 🍔 <br>
-**I Want** something good to eat 🥘 <br>
-**So That** my stomach and my brain will be satisfied when I am done 😄 <br>
+**As a** una student 🦁  <br>
+**I Want** to eat something near me on campus 🍔  <br>
+**So That** I can avoid resturant crowds, and find my food quicker 😄  <br>
 
 - card design
 - puts food first then the restaurants location and price of order after
 - when you swipe right you are given the chance to go there or order out
 - Features menu items from food vendors on or around una's campus
-- can "down swipe" and fully remove the food and/or restraunt
+- can "down swipe" and fully remove the food and/or restaurant
 
 <h2> Questions? </h2>
 <ul>
