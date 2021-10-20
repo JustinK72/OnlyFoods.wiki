@@ -10,7 +10,7 @@
 - Features menu items from food vendors on or around una's campus
 - can "down swipe" and fully remove the food and/or restaurant
 
-<h2> Questions? </h2>
+<h2> General Information </h2>
 <ul>
 <li> Before and After. What itch are you gonna scratch?
   <ul> 
